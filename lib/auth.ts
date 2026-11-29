@@ -26,8 +26,6 @@ export type CurrentUser = {
  * @returns Promise<CurrentUser>
  * @throws Error if authentication fails
  */
-'use server'
-
 export async function getCurrentUser(): Promise<CurrentUser> {
   try {
     const supabase = createClient()
